@@ -16,6 +16,10 @@ tags:
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/form-cap)
 
+![Contact form admin dashboard](assets/screenshot-admin.png)
+
+*The admin dashboard — review, search, and export form submissions.*
+
 ```text
 ┌─────────────────────────────────────────────────┐
 │                   Your Website                   │
